@@ -1,0 +1,320 @@
+[
+  {
+    "timestamp": "2026-05-17T20:47:34.750Z",
+    "metric": "CPU",
+    "value": 52.25,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:35.140Z",
+    "metric": "DISK",
+    "value": 34.42,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:35.938Z",
+    "metric": "CPU",
+    "value": 18.4,
+    "server": "server-07"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:36.737Z",
+    "metric": "DISK",
+    "value": 83.2,
+    "server": "server-07"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:37.541Z",
+    "metric": "DISK",
+    "value": 80.33,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:38.337Z",
+    "metric": "CPU",
+    "value": 45.79,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:39.135Z",
+    "metric": "DISK",
+    "value": 83.71,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:39.943Z",
+    "metric": "MEMORY",
+    "value": 62.34,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:40.740Z",
+    "metric": "MEMORY",
+    "value": 21.25,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:41.538Z",
+    "metric": "DISK",
+    "value": 63.19,
+    "server": "server-06"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:42.336Z",
+    "metric": "DISK",
+    "value": 57.23,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:43.135Z",
+    "metric": "DISK",
+    "value": 1.62,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:43.937Z",
+    "metric": "DISK",
+    "value": 5.84,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:44.737Z",
+    "metric": "MEMORY",
+    "value": 21.35,
+    "server": "server-09"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:45.540Z",
+    "metric": "MEMORY",
+    "value": 57.06,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:46.335Z",
+    "metric": "CPU",
+    "value": 77.4,
+    "server": "server-02"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:47.135Z",
+    "metric": "CPU",
+    "value": 47.15,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:47.938Z",
+    "metric": "DISK",
+    "value": 86.55,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:48.740Z",
+    "metric": "DISK",
+    "value": 17.74,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:49.545Z",
+    "metric": "MEMORY",
+    "value": 5.92,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:50.337Z",
+    "metric": "MEMORY",
+    "value": 13.78,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:51.143Z",
+    "metric": "CPU",
+    "value": 9.96,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:51.934Z",
+    "metric": "MEMORY",
+    "value": 75.54,
+    "server": "server-06"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:52.737Z",
+    "metric": "DISK",
+    "value": 72.04,
+    "server": "server-07"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:53.542Z",
+    "metric": "DISK",
+    "value": 68.98,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:54.338Z",
+    "metric": "MEMORY",
+    "value": 84.77,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:55.134Z",
+    "metric": "DISK",
+    "value": 26.27,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:55.939Z",
+    "metric": "CPU",
+    "value": 43.58,
+    "server": "server-06"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:56.739Z",
+    "metric": "CPU",
+    "value": 81.8,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:57.535Z",
+    "metric": "MEMORY",
+    "value": 91.11,
+    "server": "server-09"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:58.341Z",
+    "metric": "CPU",
+    "value": 80.13,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:59.133Z",
+    "metric": "CPU",
+    "value": 20.74,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:47:59.938Z",
+    "metric": "CPU",
+    "value": 4.56,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:00.739Z",
+    "metric": "MEMORY",
+    "value": 68.2,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:01.537Z",
+    "metric": "CPU",
+    "value": 74.62,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:02.342Z",
+    "metric": "CPU",
+    "value": 65.28,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:03.134Z",
+    "metric": "CPU",
+    "value": 6.34,
+    "server": "server-02"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:03.937Z",
+    "metric": "MEMORY",
+    "value": 54.74,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:04.737Z",
+    "metric": "DISK",
+    "value": 97.31,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:05.541Z",
+    "metric": "DISK",
+    "value": 17.78,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:06.337Z",
+    "metric": "MEMORY",
+    "value": 63.95,
+    "server": "server-03"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:07.138Z",
+    "metric": "MEMORY",
+    "value": 25.09,
+    "server": "server-02"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:07.941Z",
+    "metric": "DISK",
+    "value": 48.69,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:08.738Z",
+    "metric": "DISK",
+    "value": 54.41,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:09.554Z",
+    "metric": "CPU",
+    "value": 57.27,
+    "server": "server-04"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:10.337Z",
+    "metric": "CPU",
+    "value": 14.38,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:11.137Z",
+    "metric": "DISK",
+    "value": 32.84,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:11.936Z",
+    "metric": "MEMORY",
+    "value": 69.76,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:12.752Z",
+    "metric": "DISK",
+    "value": 94.18,
+    "server": "server-01"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:13.544Z",
+    "metric": "MEMORY",
+    "value": 69.28,
+    "server": "server-08"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:14.335Z",
+    "metric": "MEMORY",
+    "value": 14.24,
+    "server": "server-05"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:15.137Z",
+    "metric": "MEMORY",
+    "value": 65.74,
+    "server": "server-10"
+  },
+  {
+    "timestamp": "2026-05-17T20:48:15.936Z",
+    "metric": "DISK",
+    "value": 87.6,
+    "server": "server-03"
+  }
+]
